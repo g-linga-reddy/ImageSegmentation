@@ -1,0 +1,10 @@
+# Packages the notebook imports. Google Colab already provides all of them except, on some images, pycocotools,
+# which the first cell installs when it is missing. The exact versions of a run are saved in linga_out/environment.json.
+torch>=2.3
+torchvision>=0.18
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.7
+Pillow>=9.4
+pycocotools>=2.0.7
+ipython>=7.34
