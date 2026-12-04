@@ -1,0 +1,16 @@
+linga: Gemini test-image prompts (one image per prompt, each in a fresh Gemini chat, no text in the image, single scene).
+Purpose: qualitative check of the frozen, validation-selected model on unseen images. The study asks whether shallow skip
+connections help with thin structures, so most scenes contain thin parts (chair legs and backs, limbs, clock hands and
+rims, car mirrors and antennas). Mixed styles and viewpoints test generalisation. Together the ten scenes contain all four
+classes.
+
+01 Realistic photo of three bar stools with long thin metal legs in a row against a white kitchen counter.
+02 Realistic photo of a cyclist in a skin-tight suit seen from the side, arms and legs fully extended, on an empty road.
+03 Realistic photo of a vintage car with chrome side mirrors and a tall whip antenna parked on gravel, side view.
+04 Realistic photo of a minimalist wall clock with very thin hands and no numbers on a concrete wall.
+05 Realistic photo of a person stretching in a yoga pose next to a wooden chair with spindle back rails, daylight.
+06 Realistic photo of a street at night with a parked car, a person walking under a lamp and an ornate street clock on a thin pole.
+07 Pencil sketch of an old man reading in a rocking chair, with a pendulum clock on the wall behind him.
+08 Top-down aerial photo of a car park with several cars and people walking between them.
+09 Flat vector illustration of a classroom with rows of chairs, a teacher standing and a round clock on the wall.
+10 Realistic photo of a cluttered garden patio with folding chairs, a bicycle and a child running, harsh midday shadows.

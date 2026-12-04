@@ -1,0 +1,5 @@
+Generated 20 November 2026 in the Gemini web app, one fresh chat per prompt, using the ten
+prompts in prompts.txt. Each prompt was sent with the prefix "Generate an image (photo, no text, single scene):" (photographic
+scenes) or "Generate an image (no text, single scene):" (pencil sketch 07 and vector illustration 09). Every prompt produced an
+image at the first attempt; none was regenerated or discarded.
+The files are Gemini's full-size downloads (2752x1536 JPEG), renamed 01 to 10 in prompt order.
